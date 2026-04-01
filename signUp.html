@@ -17,14 +17,14 @@
 
 <body class="d-flex justify-content-center align-items-center">
 
-    <div class="auth-card shadow">
+    <div class="auth-card shadow my-4">
         <h3 class="text-center mb-3">
             <span class="brand-text">WANDR</span> Signup
         </h3>
 
         <button id="goHomeBtn" class="btn-close position-absolute top-0 end-0 m-3"></button>
 
-        <form id="signupForm">
+        <form id="signupForm" autocomplete="off">
 
             <div class="mb-3">
                 <div class="input-group">
@@ -37,41 +37,49 @@
 
             <div class="mb-3">
                 <div class="input-group">
-                <span class="input-group-text"><i class="fa fa-envelope"></i></span>
-                <input type="email" class="form-control" id="email" placeholder="Email">
+                    <span class="input-group-text"><i class="fa fa-envelope"></i></span>
+                    <input type="email" class="form-control" id="email" placeholder="Email">
                 </div>
                 <span class="error" id="emailError"></span>
             </div>
 
-            <div class="mb-2 input-group">
-                <span class="input-group-text"><i class="fa fa-phone"></i></span>
-                <input type="text" class="form-control" id="phone" placeholder="Phone Number">
+            <div class="mb-3">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa fa-phone"></i></span>
+                    <input type="text" class="form-control" id="phone" placeholder="Phone Number">
+                </div>
+                <span class="error" id="phoneError"></span>
             </div>
-            <small class="error" id="phoneError"></small>
 
-            <div class="mb-2 input-group">
-                <span class="input-group-text"><i class="fa fa-location-dot"></i></span>
-                <input type="text" class="form-control" id="city" placeholder="City">
+            <div class="mb-3">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa fa-location-dot"></i></span>
+                    <input type="text" class="form-control" id="city" placeholder="City">
+                </div>
+                <span class="error" id="cityError"></span>
             </div>
-            <small class="error" id="cityError"></small>
 
-            <div class="mb-2 input-group">
-                <span class="input-group-text"><i class="fa fa-lock"></i></span>
-                <input type="password" class="form-control" id="password" placeholder="Password">
-                <span class="input-group-text" id="togglePassword">
-                    <i class="fa fa-eye"></i>
-                </span>
+            <div class="mb-3">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa fa-lock"></i></span>
+                    <input type="password" class="form-control" id="password" placeholder="Password">
+                    <span class="input-group-text" id="togglePassword">
+                        <i class="fa fa-eye-slash"></i>
+                    </span>
+                </div>
+                <span class="error" id="passwordError"></span>
             </div>
-            <small class="error" id="passwordError"></small>
 
-            <div class="mb-2 input-group">
-                <span class="input-group-text"><i class="fa fa-lock"></i></span>
-                <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm Password">
-                <span class="input-group-text" id="toggleConfirmPassword">
-                    <i class="fa fa-eye"></i>
-                </span>
+            <div class="mb-3">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa fa-lock"></i></span>
+                    <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm Password">
+                    <span class="input-group-text" id="toggleConfirmPassword">
+                        <i class="fa fa-eye-slash"></i>
+                    </span>
+                </div>
+                <span class="error" id="confirmError"></span>
             </div>
-            <small class="error" id="confirmError"></small>
 
             <button class="btn btn-theme w-100 mt-3">Signup</button>
 

@@ -1,7 +1,7 @@
 body {
     font-family: 'Noto Sans JP', sans-serif;
     background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-        url('./images/Athirappilly.jpeg') center/cover no-repeat;
+        url('../images/Athirappilly.jpeg') center/cover no-repeat;
     min-height: 100vh;
 }
 
@@ -32,7 +32,17 @@ body {
     box-shadow: 0 0 0 0.2rem rgba(255, 107, 0, 0.25);
 }
 
+.btn-close {
+    background-color: rgba(255, 107, 0, 0.5);
+    padding: 8px;
+    opacity: 1;
+}
+
+.btn-close:hover {
+    background-color: #ff6b00;
+}
+
 .error {
-    color: red;
+    color: #ff1500;
     font-size: 0.8rem;
 }

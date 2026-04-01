@@ -23,8 +23,18 @@ if (toggleConfirmPasswordBtn) {
 function togglePassword(id) {
     const field = document.getElementById(id);
     field.type = field.type === "password" ? "text" : "password";
-    field.nextElementSibling.querySelector("i").classList.toggle("fa-eye-slash");
+    field.nextElementSibling.querySelector("i").classList.toggle("fa-eye");
 }
+
+// 
+document.querySelectorAll("input").forEach(input => {
+    input.addEventListener("input", function () {
+        const errorSpan = this.parentElement.nextElementSibling;
+        if (errorSpan && errorSpan.classList.contains("error")) {
+        errorSpan.textContent = "";
+        }
+    });
+});
 
 // Signup Validation
 const signupForm = document.getElementById("signupForm");
@@ -86,7 +96,7 @@ if (signupForm) {
         // Store user
             localStorage.setItem("user", JSON.stringify({ email, password }));
             alert("Signup successful!");
-            window.location.href = "signin.html";
+            window.location.href = "signIn.html";
         }
     });
 }

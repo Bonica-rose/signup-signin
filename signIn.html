@@ -23,22 +23,26 @@
 
         <button id="goHomeBtn" class="btn-close position-absolute top-0 end-0 m-3"></button>
 
-        <form id="signinForm">
+        <form id="signinForm" autocomplete="off">
 
-            <div class="mb-3 input-group">
-                <span class="input-group-text"><i class="fa fa-envelope"></i></span>
-                <input type="email" class="form-control" id="loginEmail" placeholder="Email">
+            <div class="mb-3">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa fa-envelope"></i></span>
+                    <input type="email" class="form-control" id="loginEmail" placeholder="Email">
+                </div>
+                <span class="error" id="loginEmailError"></span>
             </div>
-            <small class="error" id="loginEmailError"></small>
 
-            <div class="mb-3 input-group">
-                <span class="input-group-text"><i class="fa fa-lock"></i></span>
-                <input type="password" class="form-control" id="loginPassword" placeholder="Password">
-                <span class="input-group-text" id="toggleLoginPassword">
-                    <i class="fa fa-eye"></i>
-                </span>
+            <div class="mb-3">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="fa fa-lock"></i></span>
+                    <input type="password" class="form-control" id="loginPassword" placeholder="Password">
+                    <span class="input-group-text" id="toggleLoginPassword">
+                        <i class="fa fa-eye-slash"></i>
+                    </span>
+                </div>
+                <span class="error" id="loginPasswordError"></span>
             </div>
-            <small class="error" id="loginPasswordError"></small>
 
             <button class="btn btn-theme w-100 mt-3">SignIn</button>
 
