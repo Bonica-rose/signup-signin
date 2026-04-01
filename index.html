@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wandr | Adventure Awaits</title>
+    <link rel="icon" href="./favicon.ico">
+    <meta name="description"
+        content="Discover curated travel experiences with WANDR. Explore Athirappilly Waterfalls, Pink City, and more with our expert local guides.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- Header  -->
+    <header>
+        <nav class="nav-container">
+            <!-- Brand -->
+            <div class="brand">
+                <img src="./images/logo-orange.svg" alt="logo" class="brand-img">
+                <span class="brand-text">WANDR</span>
+            </div>
+            <!-- Mobile menu toggle -->
+            <input type="checkbox" id="menu-toggle" class="sr-only">
+            <label for="menu-toggle" class="hamburger" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </label>
+            <!-- Navigation -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+                <!-- Auth Buttons -->
+                <li><a href="./signIn.html" class="login-btn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main content  -->
+    <main>
+        <!-- Hero section  -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Adventure Awaits</h1>
+                <p>Discover hidden gems and breathtaking landscapes with our expert guides.</p>
+                <a href="#destinations" class="cta-btn">Start Exploring</a>
+            </div>
+        </section>
+
+        <!-- Destinations section  -->
+        <section id="destinations" class="destinations">
+            <div class="dest-header">
+                <h2>Popular Destinations</h2>
+                <p>Timeless heritage, vibrant culture, and breathtaking landscapes.</p>
+            </div>
+            <div class="dest-container">
+                <!-- Kerala  -->
+                <article class="dest-card">
+                    <img src="./images/Athirappilly.jpeg" alt="Athirappilly Waterfalls">
+                    <div class="dest-info-overlay">
+                        <h3>Kerala</h3>
+                        <h2>Athirappilly Waterfalls</h2>
+                        <p>Often called the “Niagara of India,” is the largest waterfall in Kerala.
+                            Located in Thrissur district, it cascades dramatically amidst lush green forests of the Western
+                            Ghats. The roaring monsoon flow and scenic trekking paths make it a favorite for nature and
+                            adventure lovers. Its breathtaking beauty has also made it a popular filming location.</p>
+                    </div>
+                </article>
+
+                <!-- Tamil Nadu -->
+                <article class="dest-card">
+                    <img src="./images/tNadu.jpeg" alt="Sri Ranganathaswamy Temple">
+                    <div class="dest-info-overlay">
+                        <h3>Tamil Nadu</h3>
+                        <h2>Sri Ranganathaswamy Temple</h2>
+                        <p>One of the largest functioning Hindu temples in the world, this magnificent shrine in Srirangam is
+                            dedicated to Lord Ranganatha. Renowned for its towering gopurams and intricate architecture, it
+                            stands as a timeless symbol of devotion and Dravidian grandeur. Its intricate carvings and vast
+                            courtyards reflect centuries of devotion and artistic excellence.</p>
+                    </div>
+                </article>
+
+                <!-- Karnataka -->
+                <article class="dest-card">
+                    <img src="./images/hampi.jpeg" alt="Hampi">
+                    <div class="dest-info-overlay">
+                        <h3>Karnataka</h3>
+                        <h2>Hampi</h2>
+                        <p>A UNESCO World Heritage Site renowned for its magnificent ruins and ancient temples.
+                            Once the glorious capital of the Vijayanagara Empire, it showcases grand architecture and rich
+                            history. Its dramatic landscape of giant boulders, stone chariots, and sacred riverbanks creates a
+                            surreal atmosphere.</p>
+                    </div>
+                </article>
+
+                <!-- Rajasthan -->
+                <article class="dest-card">
+                    <img src="./images/pink.jpeg" alt="The Pink City">
+                    <div class="dest-info-overlay">
+                        <h3>Rajasthan</h3>
+                        <h2>The Pink City</h2>
+                        <p>Jaipur, the capital of Rajasthan, is famously known as the “Pink City” for its distinctive
+                            rose-colored buildings. It is home to magnificent forts and palaces like Amer Fort and City Palace,
+                            reflecting royal heritage. The city blends vibrant culture, bustling bazaars, and stunning
+                            architecture. Jaipur offers a rich experience of history, tradition, and regal charm.</p>
+                    </div>
+                </article>
+
+                <!-- Himachal Pradesh -->
+                <article class="dest-card">
+                    <img src="./images/spiti.jpeg" alt="Spiti Valley">
+                    <div class="dest-info-overlay">
+                        <h3>Himachal Pradesh</h3>
+                        <h2>Spiti Valley</h2>
+                        <p>A high-altitude cold desert known for rugged landscapes and remote monasteries. Ideal for adventure
+                            biking, trekking, and camping under clear Himalayan skies. Its dramatic terrain offers an
+                            unforgettable offbeat experience. It lies in the eastern part of Himachal Pradesh, near the
+                            Indo-Tibetan border.</p>
+                    </div>
+                </article>
+
+                <!-- Meghalaya -->
+                <article class="dest-card">
+                    <img src="./images/falls.jpeg" alt="Elephant Falls">
+                    <div class="dest-info-overlay">
+                        <h3>Meghalaya</h3>
+                        <h2>Elephant Falls</h2>
+                        <p>Elephant Falls is located near the capital city of Shillong. It is a beautiful three-tiered waterfall
+                            surrounded by lush greenery and rocky terrain. Easily accessible and popular among tourists, it is
+                            one of the most visited natural attractions in Meghalaya. The falls are especially stunning during
+                            the monsoon season when the water flow is strong and vibrant.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Features section  -->
+        <section id="features" class="features">
+            <div class="features-header">
+                <h2>Why Choose Us</h2>
+                <p class="mission">Our mission is to make exploration accessible and unforgettable.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-route"></i></div>
+                    <h3>Curated Experiences</h3>
+                    <p>Handpicked destinations and journeys crafted for depth and discovery.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Safe Travel</h3>
+                    <p>Verified accommodations and 24/7 support.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Smart Planning</h3>
+                    <p>Intuitive tools that simplify itinerary creation and travel management.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-user-check"></i></div>
+                    <h3>Trusted Guides</h3>
+                    <p>Explore places with verified local insights and recommendations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section  -->
+        <section id="contact" class="contact">
+            <div class="contact-overlay">
+                <div class="contact-card">
+        
+                    <div class="contact-header">
+                        <h2>Let's Plan Your Next Journey</h2>
+                        <p>Connect with us and begin your extraordinary travel experience.</p>
+                    </div>
+        
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="user-name" class="sr-only">Your Name</label>
+                            <input type="text" id="user-name" placeholder="Your Name" required minlength="3">
+                        </div>
+                        <div class="form-group">
+                            <label for="user-email" class="sr-only">Email</label>
+                            <input type="email" id="user-email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="user-message" class="sr-only">Your Message</label>
+                            <textarea id="user-message" placeholder="Tell us about your dream journey..." rows="5" required
+                                minlength="25" maxlength="450"></textarea>
+                        </div>
+                        <div class="form-group btn-group">
+                            <button type="submit" class="form-btn">
+                                <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Send
+                            </button>
+                            <button type="reset" class="reset-btn" aria-label="Reset form">
+                                <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer  -->
+    <footer class="footer">
+        <div class="footer-container">
+    
+            <!-- Brand -->
+            <div class="footer-brand">
+                <h3>WANDR</h3>
+                <p>
+                    Discover beyond the ordinary. Curated journeys crafted
+                    for modern explorers seeking beauty, depth, and discovery.
+                </p>
+            </div>
+    
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+    
+            <!-- Contact -->
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p>hello@wandr.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>Kerala, India</p>
+                </div>
+            </div>
+    
+            <!-- Social -->
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Follow us on Instagram">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Follow us on Facebook">
+                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Follow us on Twitter">
+                        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Follow us on WhatsApp">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+            <span><a href="#">Back to the top</a></span>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>© 2026 WANDR. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
