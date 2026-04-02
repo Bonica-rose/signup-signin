@@ -81,22 +81,37 @@ if (signupForm) {
         }
 
         if (!passwordRegex.test(password)) {
-            document.getElementById("passwordError").textContent =
-                "Min 8 chars with letters & numbers";
+            document.getElementById("passwordError").textContent = "Min 8 chars with letters & numbers";
             valid = false;
         }
 
         if (password !== confirmPassword) {
-            document.getElementById("confirmError").textContent =
-                "Passwords do not match";
+            document.getElementById("confirmError").textContent = "Passwords do not match";
             valid = false;
         }
 
         if (valid) {
-        // Store user
-            localStorage.setItem("user", JSON.stringify({ name, email, password }));
-            alert("Signup successful!");
-            window.location.href = "signIn.html";
+            // Store user
+            // localStorage.setItem("user", JSON.stringify({ name, email, password }));
+
+            const newUser = { name, email, password };
+
+            // Get existing users
+            let users = JSON.parse(localStorage.getItem("users")) || [];
+
+            // Check if user already exists
+            const exists = users.some(user => user.email === newUser.email);
+            if (exists) {
+                document.getElementById("emailError").textContent = "User already exists.";
+            } else {
+                // Add new user
+                users.push(newUser);
+
+                // Save back to localStorage
+                localStorage.setItem("users", JSON.stringify(users));
+                alert("Signup successful!");
+                window.location.href = "signIn.html";
+            }            
         }
     });
 }
@@ -108,27 +123,40 @@ if (signinForm) {
         e.preventDefault();
 
         const email = document.getElementById("loginEmail").value.trim();
-        const password = document.getElementById("loginPassword").value;
-
-        const storedUser = JSON.parse(localStorage.getItem("user"));
+        const password = document.getElementById("loginPassword").value;        
 
         document.getElementById("loginEmailError").textContent = "";
         document.getElementById("loginPasswordError").textContent = "";
 
-        if (!storedUser || storedUser.email !== email) {
-            document.getElementById("loginEmailError").textContent =
-                "User not found";
+        // Single User Approach
+        // const storedUser = JSON.parse(localStorage.getItem("user"));
+        // if (!storedUser || storedUser.email !== email) {
+        //     document.getElementById("loginEmailError").textContent = "User not found";
+        //     return;
+        // }
+        // if (storedUser.password !== password) {
+        //     document.getElementById("loginPasswordError").textContent = "Incorrect password";
+        //     return;
+        // }
+
+        // Mulitiple User Approach
+        const users = JSON.parse(localStorage.getItem("users")) || [];
+        const foundUser = users.find(u => u.email === email);
+        if (!foundUser) {
+            document.getElementById("loginEmailError").textContent = "User not found";
             return;
         }
 
-        if (storedUser.password !== password) {
-            document.getElementById("loginPasswordError").textContent =
-                "Incorrect password";
+        if (foundUser.password !== password) {
+            document.getElementById("loginPasswordError").textContent = "Incorrect password";
             return;
         }
 
-        alert("Login successful!");
-        window.location.href = "index.html"; // Landing Page
+        if (foundUser) {
+            localStorage.setItem("user", JSON.stringify(foundUser)); // current session
+            alert("Login successful");
+            window.location.href = "index.html"; // Landing Page
+        }       
     });
 }
 
