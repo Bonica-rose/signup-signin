@@ -26,7 +26,7 @@ function togglePassword(id) {
     field.nextElementSibling.querySelector("i").classList.toggle("fa-eye");
 }
 
-// 
+// Clear errors on typing
 document.querySelectorAll("input").forEach(input => {
     input.addEventListener("input", function () {
         const errorSpan = this.parentElement.nextElementSibling;
@@ -61,40 +61,40 @@ if (signupForm) {
         document.querySelectorAll(".error").forEach(e => e.textContent = "");
 
         if (name === "") {
-        document.getElementById("nameError").textContent = "Name required";
-        valid = false;
+            document.getElementById("nameError").textContent = "Name required";
+            valid = false;
         }
 
         if (!emailRegex.test(email)) {
-        document.getElementById("emailError").textContent = "Invalid email";
-        valid = false;
+            document.getElementById("emailError").textContent = "Invalid email";
+            valid = false;
         }
 
         if (!phoneRegex.test(phone)) {
-        document.getElementById("phoneError").textContent = "Invalid phone";
-        valid = false;
+            document.getElementById("phoneError").textContent = "Invalid phone";
+            valid = false;
         }
 
         if (!cityRegex.test(city)) {
-        document.getElementById("cityError").textContent = "Only alphabets allowed";
-        valid = false;
+            document.getElementById("cityError").textContent = "Only alphabets allowed";
+            valid = false;
         }
 
         if (!passwordRegex.test(password)) {
-        document.getElementById("passwordError").textContent =
-            "Min 8 chars with letters & numbers";
-        valid = false;
+            document.getElementById("passwordError").textContent =
+                "Min 8 chars with letters & numbers";
+            valid = false;
         }
 
         if (password !== confirmPassword) {
-        document.getElementById("confirmError").textContent =
-            "Passwords do not match";
-        valid = false;
+            document.getElementById("confirmError").textContent =
+                "Passwords do not match";
+            valid = false;
         }
 
         if (valid) {
         // Store user
-            localStorage.setItem("user", JSON.stringify({ email, password }));
+            localStorage.setItem("user", JSON.stringify({ name, email, password }));
             alert("Signup successful!");
             window.location.href = "signIn.html";
         }
@@ -138,5 +138,6 @@ if (goHomeBtn) {
     goHomeBtn.addEventListener("click", goHome);
 }
 function goHome() {
+    localStorage.setItem("guest", "true");
     window.location.href = "index.html";
 }

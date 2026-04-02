@@ -1,23 +1,44 @@
 
 const navLinks = document.querySelector(".nav-links");
+const authBox = document.querySelector(".auth-box");
 
-const user = JSON.parse(localStorage.getItem("user"));
+if (authBox) {
+    const user = JSON.parse(localStorage.getItem("user"));
+    const guest = localStorage.getItem("guest");
 
-if (user) {
-const loginBtn = document.querySelector(".login-btn");
+    const loginBtn = document.querySelector(".login-btn");
+    if (loginBtn) loginBtn.remove();
 
-if (loginBtn) loginBtn.remove();
+    if (user) {
+        authBox.innerHTML = `
+            <span class="welcome-text">Hi, ${user.name || "User"}</span>
+            <a href="#" id="logoutBtn" class="login-btn">
+                <i class="fa fa-sign-out"></i> Logout
+            </a>
+        `;
+    } else if (guest) {
+        authBox.innerHTML = `
+            <span class="welcome-text">Hi, Guest</span>
+            <a href="./signIn.html" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+        `;
+    } else {
+        authBox.innerHTML = `
+            <span class="welcome-text">Hi, Guest</span>
+            <a href="./signIn.html" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+        `;
+    }
 
-const li = document.createElement("li");
-li.innerHTML = `
-    <a href="#" id="logoutBtn">
-    <i class="fa fa-user"></i> Logout
-    </a>
-`;
-navLinks.appendChild(li);
-
-document.getElementById("logoutBtn").addEventListener("click", () => {
-    localStorage.removeItem("user");
-    location.reload();
-});
+    const logoutBtn = document.getElementById("logoutBtn");
+    if (logoutBtn) {
+        logoutBtn.addEventListener("click", () => {
+            localStorage.removeItem("user");
+            localStorage.removeItem("guest");
+            location.reload();
+        });
+    }
 }
+

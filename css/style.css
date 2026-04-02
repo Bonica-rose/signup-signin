@@ -129,9 +129,10 @@ header {
     transition: color 0.3s ease;
 }
 
-.nav-links a:hover {
+.nav-links a:not(.login-btn):hover {
     color: var(--secondary-color);
-    padding-left: 10px;
+    /* padding-left: 10px; */
+    transform: translateX(6px);
 }
 
 /* Toggle Menu */
@@ -140,26 +141,35 @@ header {
 }
 
 /** ==== Auth ==== */
-.login-btn {
-    background-color: #ff6b00;
-    color: white !important;
-    padding: 6px 14px;
-    border-radius: 6px;
-    transition: 0.3s;
+.auth-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
 }
 
+.welcome-text {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* Improved Button */
+.login-btn {
+    background: var(--secondary-color);
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+/* Smooth hover */
 .login-btn:hover {
-    background-color: #e65c00;
+    background: #e65c00;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
-
-.login-btn {
-    position: static !important;
-}
-
-.login-btn::after {
-    content: none !important;
-}
-
 
 
 /** ==== Hero ==== */
@@ -598,12 +608,13 @@ header {
         display: inline-block;
     }
 
-    .nav-links a:hover {
-        padding-left: 0;
+    .nav-links a:not(.login-btn):hover {
+        /* padding-left: 0; */
+        transform: translateX(0);
     }
 
-    /* Animated Underline Hook */
-    .nav-links a::after {
+    /* Animated Underline Hook: Only apply underline to normal links */
+    .nav-links a:not(.login-btn)::after {
         content: "";
         position: absolute;
         bottom: -4px;
@@ -613,7 +624,7 @@ header {
         background: var(--secondary-color);
         transition: width 0.3s ease-in-out;
     }
-
+    
     /* Hover State */
     .nav-links a:hover::after {
         width: 100%;
