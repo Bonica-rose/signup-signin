@@ -11,3 +11,7 @@ A modern and responsive travel website built using HTML, CSS, Bootstrap 5.3, and
  - Login & Logout in navbar
  - Guest mode (skip login option)
  - User data stored using localStorage
+
+## Screenshots
+ - ![alt text](<SignIn WANDR.png>)
+ - ![alt text](<Signup WANDR.png>)
