@@ -13,5 +13,11 @@ A modern and responsive travel website built using HTML, CSS, Bootstrap 5.3, and
  - User data stored using localStorage
 
 ## Screenshots
- - ![alt text](<SignIn WANDR.png>)
- - ![alt text](<Signup WANDR.png>)
+ - Guest Mode
+ ![alt text](<Wandr Guest Mode.png>)
+ - User Mode
+ ![alt text](<Wandr User Mode.png>)
+ - SignIn Page
+![alt text](<SignIn WANDR.png>)
+ - SignUp Page
+![alt text](<Signup WANDR.png>)
