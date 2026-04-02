@@ -9,6 +9,12 @@ if (authBox) {
     const loginBtn = document.querySelector(".login-btn");
     if (loginBtn) loginBtn.remove();
 
+    if (guest && !user) {
+        setTimeout(() => {
+            window.location.href = "signIn.html";
+        }, 9000);
+    }
+
     if (user) {
         authBox.innerHTML = `
             <span class="welcome-text">Hi, ${user.name || "User"}</span>
